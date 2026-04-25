@@ -41,7 +41,7 @@ include(FetchContent)
 
 project(
     gv
-    LANGUAGES CXX
+    LANGUAGES C CXX
     VERSION 0.3.0)
 
 # * Git clokne the ABC repo at build time
